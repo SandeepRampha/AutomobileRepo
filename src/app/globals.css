@@ -1,82 +1,10 @@
 @import "tailwindcss";
 
 /* =========================================================
-   LIGHT MODE: GOLD, WHITE & ASH
-   ========================================================= */
-[data-theme="light"] {
-  --dl-canvas: #ffffff;
-  --dl-surface: #ffffff;
-  --dl-soft: #f2f3f5;
-  --dl-border: #dfe2e6;
-  --dl-border-strong: #c2c7ce;
-
-  --dl-ink: #1e2226;
-  --dl-heading: #14171a;
-  --dl-muted: #5d646d;
-
-  --dl-gold: #b58d38;
-  --dl-gold-hover: #9a7426;
-  --dl-gold-bright: #cfa853;
-  --dl-gold-soft: #f5f2ea;
-  --dl-gold-ink: #ffffff;
-
-  --dl-btn-bg: #1f2429;
-  --dl-btn-hover: #323940;
-  --dl-btn-ink: #ffffff;
-
-  --dl-band: #eceef1;
-  --dl-band-elevated: #ffffff;
-  --dl-band-ink: #14171a;
-  --dl-band-muted: #555c65;
-  --dl-band-accent: #9a7426;
-  --dl-band-border: rgba(31, 36, 41, 0.14);
-  --dl-band-watermark: rgba(31, 36, 41, 0.045);
-  --dl-band-input-scheme: light;
-
-  --dl-hero-bg: #f4f5f7;
-  --dl-hero-ink: #14171a;
-  --dl-hero-muted: #525962;
-  --dl-hero-accent: #9a7426;
-  --dl-hero-bar-bg: #ffffff;
-  --dl-hero-border: rgba(31, 36, 41, 0.14);
-
-  --dl-pill-sale-bg: #1f2429;
-  --dl-pill-sale-ink: #f4f5f7;
-  --dl-pill-sale-border: #1f2429;
-  --dl-pill-rent-bg: #b58d38;
-  --dl-pill-rent-ink: #ffffff;
-  --dl-pill-rent-border: #9a7426;
-  --dl-pill-hybrid-bg: #ffffff;
-  --dl-pill-hybrid-ink: #1f2429;
-  --dl-pill-hybrid-border: #b58d38;
-
-  --dl-slider-track: rgba(31, 36, 41, 0.2);
-
-  /* Wheel loader tokens */
-  --dl-wheel-rim: #b58d38;
-  --dl-wheel-tire: #272d34;
-  --dl-wheel-spoke: rgba(181, 141, 56, 0.65);
-  --dl-wheel-hub-fill: #ffffff;
-  --dl-wheel-center: #ffffff;
-
-  /* Compatibility aliases */
-  --alabaster: var(--dl-canvas);
-  --ivory: var(--dl-surface);
-  --linen: var(--dl-soft);
-  --racing-green: var(--dl-band);
-  --heritage-pine: var(--dl-band-elevated);
-  --charcoal: var(--dl-ink);
-  --slate: var(--dl-muted);
-  --brass: var(--dl-gold);
-  --brass-light: var(--dl-gold-bright);
-  --border-warm: var(--dl-border);
-}
-
-/* =========================================================
    DARK MODE: GOLD, GRAPHITE & PORCELAIN (Default)
    ========================================================= */
 :root,
-[data-theme="dark"] {
+html[data-theme="dark"] {
   --dl-canvas: #0f1114;
   --dl-surface: #171a1f;
   --dl-soft: #1d2128;
@@ -131,6 +59,78 @@
   --dl-wheel-spoke: rgba(227, 194, 120, 0.72);
   --dl-wheel-hub-fill: #0f1114;
   --dl-wheel-center: #0f1114;
+
+  /* Compatibility aliases */
+  --alabaster: var(--dl-canvas);
+  --ivory: var(--dl-surface);
+  --linen: var(--dl-soft);
+  --racing-green: var(--dl-band);
+  --heritage-pine: var(--dl-band-elevated);
+  --charcoal: var(--dl-ink);
+  --slate: var(--dl-muted);
+  --brass: var(--dl-gold);
+  --brass-light: var(--dl-gold-bright);
+  --border-warm: var(--dl-border);
+}
+
+/* =========================================================
+   LIGHT MODE: GOLD, WHITE & ASH
+   ========================================================= */
+html[data-theme="light"] {
+  --dl-canvas: #ffffff;
+  --dl-surface: #ffffff;
+  --dl-soft: #f2f3f5;
+  --dl-border: #dfe2e6;
+  --dl-border-strong: #c2c7ce;
+
+  --dl-ink: #1e2226;
+  --dl-heading: #14171a;
+  --dl-muted: #5d646d;
+
+  --dl-gold: #b58d38;
+  --dl-gold-hover: #9a7426;
+  --dl-gold-bright: #cfa853;
+  --dl-gold-soft: #f5f2ea;
+  --dl-gold-ink: #ffffff;
+
+  --dl-btn-bg: #1f2429;
+  --dl-btn-hover: #323940;
+  --dl-btn-ink: #ffffff;
+
+  --dl-band: #eceef1;
+  --dl-band-elevated: #ffffff;
+  --dl-band-ink: #14171a;
+  --dl-band-muted: #555c65;
+  --dl-band-accent: #9a7426;
+  --dl-band-border: rgba(31, 36, 41, 0.14);
+  --dl-band-watermark: rgba(31, 36, 41, 0.045);
+  --dl-band-input-scheme: light;
+
+  --dl-hero-bg: #f4f5f7;
+  --dl-hero-ink: #14171a;
+  --dl-hero-muted: #525962;
+  --dl-hero-accent: #9a7426;
+  --dl-hero-bar-bg: #ffffff;
+  --dl-hero-border: rgba(31, 36, 41, 0.14);
+
+  --dl-pill-sale-bg: #1f2429;
+  --dl-pill-sale-ink: #f4f5f7;
+  --dl-pill-sale-border: #1f2429;
+  --dl-pill-rent-bg: #b58d38;
+  --dl-pill-rent-ink: #ffffff;
+  --dl-pill-rent-border: #9a7426;
+  --dl-pill-hybrid-bg: #ffffff;
+  --dl-pill-hybrid-ink: #1f2429;
+  --dl-pill-hybrid-border: #b58d38;
+
+  --dl-slider-track: rgba(31, 36, 41, 0.2);
+
+  /* Wheel loader tokens */
+  --dl-wheel-rim: #b58d38;
+  --dl-wheel-tire: #272d34;
+  --dl-wheel-spoke: rgba(181, 141, 56, 0.65);
+  --dl-wheel-hub-fill: #ffffff;
+  --dl-wheel-center: #ffffff;
 }
 
 @theme inline {
